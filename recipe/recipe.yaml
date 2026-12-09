@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: escape-fel
-  version: "0.3.8"
+  version: "0.3.9"
 
 package:
   name: ${{ name | lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') }}-${{ version }}.tar.gz
-  sha256: 0184a80bffb0d24e949a510b433607387fc55ca3424234b781fd095251d8f5b0
+  sha256: a990b0d201c21eb3ad5c67080fee17d21df832b48110ba9ac7fdf4fef89934a3
 
 build:
   number: 0
